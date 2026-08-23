@@ -5,7 +5,14 @@ A custom PC build for a one person, online, small business.
 • Requester asked me to build a desktop computer that be can used for a small business. This computer would need to be able to run multiple applications at the same time, Adobe Photoshop, and be able to handle large photoshop files. 
 
 ## Parts List
-• AMD Ryzen 9 9950x Granite Ridge
+1. Gigabyte X870 Aorus Elite WiFi 7 ATX Motherboard
+2. AMD Ryzen 9 9950x Granite Ridge AM5 4.30GHz 16-Core Boxed Processor
+3. Klevv FIT V 32GB (2 x 16GB) DDR5-6000 PC5-48000 CL30 Dual Channel Desktop Memory Kit - Jet Black
+4. Gigabyte NVIDIA GeForce RTX 5070Ti WINDFORCE SFF Overclocked Triple Fan 16GB GDDR7 PCIe 5.0 Graphics Card
+5. Samsung 9100 PRO 2TB Samsung V NAND TLC NAND (V8) PCIe Gen 5 x4 NVMe M.2 Internal SSD
+6. Corsair NAUTILUS 360 RS ARGB 360mm AIO Liquid CPU Cooling Kit - Black
+7. Lian Li EDGE GOLD 1000 Watt 80 Plus Gold ATX Fully Modular Power Supply (Black) - ATX 3.1 Compatible
+
 ## Component Selection
 
 ## Design Decisions
