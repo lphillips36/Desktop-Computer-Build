@@ -26,19 +26,6 @@ This part took me the longest due to having issues with internet section of the 
 I needed to go to the motherboard's manufacturer website and download the correct driver to a usb drive. The box of the motherboard was not specific as to which driver--either Realtek or Mediatek--this motherboard used so I decided to download both to test which one was the correct driver. This allowed me to download a zip file containing the application for the driver. I then had to download a third party application to access that driver from the application from the zip file.
 
 ## Troubleshooting
-Problem 1 - WIFI setup within Windows configuration
-  What happened:
-  As I was setting up Windows I wasn't able to configure the WIFI because the computer lacked the WIFI driver and I was nowhere near an ethernet port to bypass this issue.
-
-  What I researched:
-  On a separate computer, I utilized the Internet and found there was a way to bypass the WIFI setup portion of the Windows configuration using the command prompt and the command oobe/bypassnro.
-  I searched for more information on this motherboard on why I could not setup the WIFI during Windows configuration and it was due to WIFI 7 being relatively new that sometimes Windows installation does not have a driver for them yet (FIX THIS). I then searched for the manufacturer--Gigabyte--and located their support page which included a list of different types of drivers. I used the box the motherboard came in to identify the revision of the motherboard I had to verify I was on the correct version of the support page. There were two types of WIFI drivers for this--RealTek and MediaTek--and the box was not specific to which driver this motherboard required. (talk about needed third-party app 7-zip to extract the driver files out of the .exe file from the motherboard manufacturer website)
-
-  Solution:
-  I downloaded the driver and extracted it within an empty flashdrive and used third-party application 7-zip to extract the files from the .exe application. I then moved the flashdrive to the new computer and installed the driver and setup the WIFI on the new computer.
-
-  What I learned:
-  I am disappointed in how long it took me to fix this issue. I am familiar with needing to update drivers, but this was the first time I have had to troubleshoot drivers, especially within the setup of Windows. Next time I have this issue, I will know what to look for. (FIX THIS.)
 
 
 Problem 2 - Need to install other drivers
