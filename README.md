@@ -25,16 +25,6 @@ This part took me the longest due to having issues with internet section of the 
 </br>
 I needed to go to the motherboard's manufacturer website and download the correct driver to a usb drive. The box of the motherboard was not specific as to which driver--either Realtek or Mediatek--this motherboard used so I decided to download both to test which one was the correct driver. This allowed me to download a zip file containing the application for the driver. I then had to download a third party application to access that driver from the application from the zip file.
 
-## Troubleshooting
-
-
-Problem 2 - Need to install other drivers
-  What happened:
-  (This issue intertwines with Problem 1) After I setup Windows and created a user profile, I found out that the GPU wasn't working through checking the task manager. I also didn't hear nor see the fans moving. Initially, I reseated the GPU to verify that it was installed properly, but I still had the same issue.
-  
-  Solution:
-  After having fixed Problem 1, I could download every driver that Microsoft recommended for the new desktop computer, which included the GPU driver. After downloading the driver, I went back into task manager and verified the GPU was working properly.
-
   
 
 ## Overall Project Lessons Learned
