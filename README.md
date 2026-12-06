@@ -38,5 +38,5 @@ This project gave me practical experience with:
 * Driver installation and management
 * BIOS/UEFI configuration
 * Hardware and software troubleshooting
-* Technical documentation - After completing this project I realize I should have taken more pictures during assembly. My next project will include more visual documentation if the situation calls for it.
+* Technical documentation - After completing this project I realize I should have taken more pictures during assembly to show the installation process. My next project will include more visual documentation.
 
