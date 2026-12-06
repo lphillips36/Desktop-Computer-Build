@@ -1,5 +1,5 @@
- # Desktop Computer Build
-A custom desktop computer build for a one person, online, small business.
+ # Desktop Computer Assembly
+A desktop computer build for one person for personal use and their online, small business.
 
 ---
 
@@ -18,7 +18,7 @@ A custom desktop computer build for a one person, online, small business.
 * NZXT H9 Flow RGB Tower (Black)
 
 > [!NOTE]
-> While planning this project I utilized the sales at the Microcenter and was able to get some of the parts when they were on sale.
+> I utilized the sales at the Microcenter and was able to get some of these parts when they were on sale.
 
 ## Component Selection
 
@@ -38,5 +38,5 @@ This project gave me practical experience with:
 * Driver installation and management
 * BIOS/UEFI configuration
 * Hardware and software troubleshooting
-* Technical documentation
+* Technical documentation - After completing this project I realize I should have taken more pictures during assembly. My next project will include more visual documentation if the situation calls for it.
 
