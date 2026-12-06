@@ -1,4 +1,4 @@
- # Desktop Computer Assembly
+ # Desktop Computer Build
 A desktop computer build for one person for personal use and their online, small business.
 
 ---
