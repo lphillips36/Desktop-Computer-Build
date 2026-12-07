@@ -34,7 +34,7 @@ This project gave me practical experience with:
 * Driver installation and management
 * BIOS/UEFI configuration
 * Hardware and software troubleshooting
-* Technical documentation - After completing this project I realize I should have taken more pictures during assembly to show the installation process. My next project will include more visual documentation.
+* Technical documentation - After completing this project I realize I should have taken more and better pictures during assembly to show the installation process. My next project will include more visual documentation.
 
 ### One Week Follow Up -
 I checked in with the user to verify everything was working correctly and if they had any issues. They informed me they did not have any issues and are enjoying their new desktop computer. The user expressed how the new computer allows them to separate their career from their online business and now have no issues with running multiple applications at once.
