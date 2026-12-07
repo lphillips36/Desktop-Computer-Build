@@ -4,7 +4,7 @@ A desktop computer project for one person for personal use and their online, sma
 ---
 
 ## Project Overview
-• User asked me to build a desktop computer that be can used for a small business and personal-use. The user stated the computer they are currently using is their work computer and is slow when running multiple applications at once and wants to separate the two. The new desktop computer would need to be able to run multiple applications at the same time, Adobe Photoshop, and be able to handle large photoshop files, and AI usage. User stated they already had monitors, a mouse, a keyboard, and an external HDD; therefore, the tower itself needed to be planned, assembled, and functionality verified.
+User asked me to build a desktop computer that be can used for a small business and personal-use. The user stated the computer they are currently using is their work computer and is slow when running multiple applications at once and wants to separate the two. The new desktop computer would need to be able to run multiple applications at the same time, Adobe Photoshop, and be able to handle large photoshop files, and AI usage. User stated they already had monitors, a mouse, a keyboard, and an external HDD; therefore, the tower itself needed to be planned, assembled, and functionality verified.
 
 ## Parts List
 | Component | Model |
