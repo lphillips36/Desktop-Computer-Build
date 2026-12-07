@@ -22,10 +22,10 @@ A desktop computer project for one person for personal use and their online, sma
 > Utilize sales at the Microcenter, your local computer store, or online to save money.
 
 ## Hardware Assembly
-- Images documenting portions of the physical assembly can be found within the [Documentation](./Documentation/Images) directory.
+- Images documenting portions of the physical assembly can be found within the [Images](./Documentation/Images) directory.
 
 ## Troubleshooting
-- Documentation of issues encountered during setup can be found within the "Documentation" directory.
+- Documentation of issues encountered during setup can be found within the [Troubleshooting](./Documentation/Troubleshooting) directory.
 
 ## Overall Project Lessons Learned
 This project gave me practical experience with:
