@@ -25,7 +25,7 @@ A desktop computer project for one person for personal use and their online, sma
 
 ## Hardware Assembly
 - Images documenting portions of the physical assembly can be found within the [Images](./Documentation/Images) directory.
-   - Images include motherboard preparation and photographs of the completed system.
+   - Images include motherboard assembly and photographs of the completed system.
 
 ## Troubleshooting
 - During initial system setup, I encountered issues involving hardware drivers.
@@ -34,19 +34,20 @@ A desktop computer project for one person for personal use and their online, sma
    - [GPU Not Working](./GPU-Not-Working.md)
    - [BIOS/UEFI Configuration](./BIOS-UEFI-Configuration.md)
 
-## Overall Project Lessons Learned
+## Skills Exercised
 This project gave me practical experience with:
 * Computer hardware installation and component identification
 * Windows installation and configuration
 * Driver installation and management
 * BIOS/UEFI configuration
 * Hardware and software troubleshooting
-* Technical documentation - After completing this project I realize I should have taken more and better pictures during assembly to show the installation process. My next project will include more visual documentation.
+* Technical documentation
 
-### One Week Follow Up -
+## One Week Follow Up
 I checked in with the user to verify everything was working correctly and if they had any issues. They informed me they did not have any issues and are enjoying their new desktop computer. The user expressed how the new computer allows them to separate their career from their online business and now have no issues with running multiple applications at once.
 
-### My Thoughts on this Experience -
-This was my first time researching components and assembling a desktop computer for someone else. As I was completing this project I looked into many different computer parts, compared them, verified compatibility, took measurements and lighting into consideration for space availability, design, and aesthetics; while also keeping a budget in mind and taking into account the possibility of future upgrades or add-ons if needed. </br>
+## Lessons Learned
+This was my first time researching components and assembling a desktop computer for someone else. After completing this project I realize I should have taken more and better pictures during assembly to show the installation process. My next project will include more visual documentation. As I was completing this project I looked into many different computer parts, compared them, verified compatibility, took measurements and lighting into consideration for space availability, design, and aesthetics; while also keeping a budget in mind and taking into account the possibility of future upgrades or add-ons if needed.
 
+### Honorable Mention -
 There was one brand in the parts list that I would like to mention. Before this project I had never heard of the brand Klevv but due to the price of RAM, I decided to go with Klevv due to the specifications for this RAM module and the price at the time. So, thank you Essencore, you have a new fan! :tada:
