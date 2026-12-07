@@ -27,9 +27,11 @@ A desktop computer project for one person for personal use and their online, sma
    - Images include motherboard preparation and photographs of the completed system.
 
 ## Troubleshooting
-- Documentation of issues encountered during setup can be found within the [Troubleshooting](./Documentation/Troubleshooting) directory.
-   - During initial system setup, I encountered issues involving hardware drivers.
-   - [Driver Issues](./Driver-Issues)
+- During initial system setup, I encountered issues involving hardware drivers.
+- The following documents outline the symptoms, investigation, and resolutions.
+   - [WIFI Driver](./WIFI-Driver.md)
+   - [GPU Not Working](./GPU-Not-Working.md)
+   - [BIOS/UEFI Configuration](./BIOS-UEFI-Configuration.md)
 
 ## Overall Project Lessons Learned
 This project gave me practical experience with:
