@@ -30,9 +30,9 @@ A desktop computer project for one person for personal use and their online, sma
 ## Troubleshooting
 - During initial system setup, I encountered issues involving hardware drivers.
 - The following documents outline the symptoms, investigation, and resolutions.
-   - [WIFI Driver](./WIFI-Driver.md)
-   - [GPU Not Working](./GPU-Not-Working.md)
-   - [BIOS/UEFI Configuration](./BIOS-UEFI-Configuration.md)
+   - [WIFI Driver](./Documentation/Troubleshooting/WIFI-Driver.md)
+   - [GPU Not Working](./Documentation/Troubleshooting/GPU-Not-Working.md)
+   - [BIOS/UEFI Configuration](./Documentation/Software-Setup/BIOS-UEFI-Configuration.md)
 
 ## Skills Exercised
 This project gave me practical experience with:
