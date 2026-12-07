@@ -7,8 +7,9 @@ A desktop computer project for one person for personal use and their online, sma
 • User asked me to build a desktop computer that be can used for a small business and personal-use. The user stated the computer they are currently using is their work computer and is slow when running multiple applications at once and wants to separate the two. The new desktop computer would need to be able to run multiple applications at the same time, Adobe Photoshop, and be able to handle large photoshop files, and AI usage. User stated they already had monitors, a mouse, a keyboard, and an external HDD; therefore, the tower itself needed to be planned, assembled, and functionality verified.
 
 ## Parts List
-* Gigabyte X870 Aorus Elite WIFI 7 ATX Motherboard
-* AMD Ryzen 9 9950x Granite Ridge AM5 4.30GHz 16-Core Boxed Processor
+ | Component | Model |
+* | Gigabyte X870 Aorus Elite WIFI 7 ATX Motherboard | 
+* | AMD Ryzen 9 9950x Granite Ridge AM5 4.30GHz 16-Core Boxed Processor |
 * Klevv FIT V 32GB (2 x 16GB) DDR5-6000 PC5-48000 CL30 Dual Channel Desktop Memory Kit (Jet Black)
 * Gigabyte NVIDIA GeForce RTX 5070Ti WINDFORCE SFF Overclocked Triple Fan 16GB GDDR7 PCIe 5.0 Graphics Card
 * Samsung 9100 PRO 2TB Samsung V-NAND TLC NAND (V8) PCIe Gen 5 x4 NVMe M.2 Internal SSD
@@ -23,9 +24,12 @@ A desktop computer project for one person for personal use and their online, sma
 
 ## Hardware Assembly
 - Images documenting portions of the physical assembly can be found within the [Images](./Documentation/Images) directory.
+   - Images include motherboard preparation and photographs of the completed system.
 
 ## Troubleshooting
 - Documentation of issues encountered during setup can be found within the [Troubleshooting](./Documentation/Troubleshooting) directory.
+   - During initial system setup, I encountered issues involving hardware drivers.
+   - [Driver Issues](./Driver-Issues)
 
 ## Overall Project Lessons Learned
 This project gave me practical experience with:
