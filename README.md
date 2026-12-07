@@ -42,4 +42,4 @@ I checked in with the user to verify everything was working correctly and if the
 ### My Thoughts on this Experience -
 This was my first time researching components and assembling a desktop computer for someone else. As I was completing this project I looked into many different computer parts, compared them, verified compatibility, took measurements and lighting into consideration for space availability, design, and aesthetics; while also keeping a budget in mind and taking into account the possibility of future upgrades or add-ons if needed. </br>
 
-There was one brand in the parts list that I would like to mention. Before this project I had never heard of the brand Klevv but due to the price of RAM, I decided to go with Klevv due to the specifications for this RAM module and the price at the time. So, thank you Essencore, you have a new fan!
+There was one brand in the parts list that I would like to mention. Before this project I had never heard of the brand Klevv but due to the price of RAM, I decided to go with Klevv due to the specifications for this RAM module and the price at the time. So, thank you Essencore, you have a new fan! :tada:
