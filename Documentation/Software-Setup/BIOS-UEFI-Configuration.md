@@ -1,6 +1,6 @@
 ## BIOS/UEFI Configuration
 
-I went into the BIOS to change a few settings to optimize user experience and address an issue that I was having with the GPU (graphics processing unit). An image documenting the changes I made are located in the [Images](./Desktop-Computer-Build/Documentation/Images/bios-configuration.jpg) directory.
+I went into the BIOS to change a few settings to optimize user experience and address an issue that I was having with the GPU (graphics processing unit). An image documenting the changes I made are located in the [Images](./Software-Setup/bios-configuration.jpg) directory.
 
 ## XMP/EXPO Profile - (Disabled --> EXPO 1)
 (I switched this setting from disabled to expo 1 to optimize the use of the AMD CPU. This way the CPU is being utilized better.)
