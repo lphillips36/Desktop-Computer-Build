@@ -1,8 +1,8 @@
 # Dedicated GPU Driver Not Installed
 
 ## Issue:
-After completing the Windows installation and creating a user profile, I noticed that the dedicated GPU was not appearing to function correctly. I checked Task Manager but did not see the expected GPU information under the Performance tab.<br><br>
-I initially reseated the GPU to verify that it was properly installed, but the issue persisted.
+After completing the Windows installation and creating a user profile, I noticed that Windows did not recognize the dedicated GPU. I checked Task Manager but did not see the expected GPU information under the Performance tab.<br><br>
+I initially reseated the GPU to verify that it was properly seated in its PCIe slot, but the issue persisted.
 
 ## Research and Troubleshooting:
 After resolving the Wi-Fi driver issue, I was able to connect the computer to the internet and access Windows Update.<br><br>
