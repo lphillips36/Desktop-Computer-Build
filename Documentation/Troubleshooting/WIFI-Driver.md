@@ -2,7 +2,7 @@
   
 | What happened: |
 | --- |
-| As I was setting up Windows I wasn't able to configure the WIFI because the computer lacked the WIFI driver and I was nowhere near an ethernet port to bypass this issue. |
+| As I was setting up Windows I wasn't able to configure the WIFI in the initial Windows Installation because the computer lacked the WIFI driver and I was nowhere near an ethernet port to bypass this issue. |
     
 | What I researched: |
 | --- |
