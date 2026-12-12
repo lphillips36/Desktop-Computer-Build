@@ -1,6 +1,6 @@
 # Wi-Fi Driver Not Installed
   
-## What happened:
+## Issue:
 During the initial Windows installation, I was unable to configure a Wi-Fi connection because Windows did not recognize the motherboard's wireless adapter. I was also unable to connect the computer to Ethernet because it was not near an available Ethernet port.
     
 ## Research and Troubleshooting:
