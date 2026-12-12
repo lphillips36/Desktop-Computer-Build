@@ -32,14 +32,14 @@ User asked me to build a desktop computer that be can used for a small business 
 - The following documents outline the symptoms, investigation, and resolutions.
    - [Wi-Fi Driver](./Documentation/Troubleshooting/Wi-Fi-Driver.md)
    - [GPU Not Installed](./Documentation/Troubleshooting/GPU-Not-Installed.md)
-   - [BIOS/UEFI Configuration](./Documentation/Software-Setup/BIOS-UEFI-Configuration.md)
+   - [BIOS Configuration](./Documentation/Software-Setup/BIOSConfiguration.md)
 
 ## Skills Exercised
 This project gave me practical experience with:
 * Computer hardware installation and component identification
 * Windows installation and configuration
 * Driver installation and management
-* BIOS/UEFI configuration
+* BIOS configuration
 * Hardware and software troubleshooting
 * Technical documentation
 
