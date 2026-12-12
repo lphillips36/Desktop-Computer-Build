@@ -31,7 +31,7 @@ User asked me to build a desktop computer that be can used for a small business 
 - During initial system setup, I encountered issues involving hardware drivers.
 - The following documents outline the symptoms, investigation, and resolutions.
    - [WIFI Driver](./Documentation/Troubleshooting/Wi-Fi-Driver.md)
-   - [GPU Not Working](./Documentation/Troubleshooting/GPU-Not-Working.md)
+   - [GPU Not Working](./Documentation/Troubleshooting/GPU-Not-Installed.md)
    - [BIOS/UEFI Configuration](./Documentation/Software-Setup/BIOS-UEFI-Configuration.md)
 
 ## Skills Exercised
