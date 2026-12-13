@@ -10,8 +10,8 @@ I was asked to build a desktop computer for an individual who wanted to separate
 | CPU | AMD Ryzen 9 9950X Granite Ridge AM5 4.30GHz 16-Core Boxed Processor |
 | RAM | Klevv FIT V 32GB (2 x 16GB) DDR5-6000 PC5-48000 CL30 Dual Channel Desktop Memory Kit (Jet Black) |
 | GPU | Gigabyte NVIDIA GeForce RTX 5070 Ti WINDFORCE SFF Overclocked Triple Fan 16GB GDDR7 PCIe 5.0 Graphics Card |
-| Primary Storage | Samsung 9100 PRO 2TB Samsung V-NAND TLC NAND (V8) PCIe Gen 5 x4 NVMe M.2 Internal SSD |
-| Secondary Storage | Samsung 990 PRO 2TB PCIe Gen 4 x4 NVMe M.2 Internal SSD |
+| Primary Storage | Samsung 9100 PRO 2TB Samsung V-NAND TLC NAND (V8) PCIe Gen5 x4 NVMe M.2 Internal SSD |
+| Secondary Storage | Samsung 990 PRO 2TB PCIe Gen4 x4 NVMe M.2 Internal SSD |
 | CPU Cooler | Corsair NAUTILUS 360 RS ARGB 360mm AIO Liquid CPU Cooling Kit - Black |
 | PSU | Lian Li EDGE GOLD 1000 Watt 80 Plus Gold ATX Fully Modular Power Supply (Black) - ATX 3.1 Compatible |
 | Additional Fan | NZXT F420 RGB Core Single-Frame Fan (Black) |
