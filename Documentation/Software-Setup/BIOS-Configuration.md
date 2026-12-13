@@ -2,6 +2,7 @@
 I accessed the BIOS to modify a few settings to configure the system's memory performance, enable hardware monitoring settings, and troubleshoot an issue involving the dedicated GPU.
  
 An image documenting the BIOS changes is located in the [Software-Setup](./BIOS-Configuration.jpg) directory.
+- The image captures the initial BIOS changes, including the temporary Gen4 PCIe setting. The PCIe setting was later restored to Auto.
 
 ## XMP/EXPO Profile - (Disabled &rarr; EXPO 1)
 Changed this setting from Disabled to EXPO 1 to configure the installed DDR5 memory to operate at its advertised speed and timings rather than its default settings.
