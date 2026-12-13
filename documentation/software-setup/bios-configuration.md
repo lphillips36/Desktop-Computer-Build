@@ -5,7 +5,7 @@ An image documenting the BIOS changes is located in the [Software-Setup](./bios-
 - The image captures the initial BIOS changes, including the temporary Gen4 PCIe setting. The PCIe setting was later restored to Auto.
 
 ## XMP/EXPO Profile - (Disabled &rarr; EXPO 1)
-Changed this setting from Disabled to EXPO 1 to configure the installed DDR5 memory to operate at its advertised speed and timings rather than its default settings.
+I changed this setting from Disabled to EXPO 1 to configure the installed DDR5 memory to operate at its advertised speed and timings rather than its default settings.
 
 ## SYS_FAN5_PUMP Fail Warning - (Disabled &rarr; Enabled)
 This setting was initially disabled. I enabled it to allow the BIOS to monitor the connected cooling pump and provide a warning if the pump stopped reporting its expected RPM signal.
