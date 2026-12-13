@@ -1,7 +1,4 @@
  # Desktop Computer Build
-A desktop computer project for one person for personal use and their online, small business.
-
----
 
 ## Project Overview
 I was asked to build a desktop computer for an individual who wanted to separate their personal and online business activities from their work computer. The existing computer struggled to run multiple applications simultaneously. The new computer would need to support multitasking, Adobe Photoshop and large Photoshop files, and the use of cloud-based generative AI applications. They already had monitors, a mouse, a keyboard, and an external HDD; therefore, the tower itself needed to be planned, assembled, and functionality verified.
@@ -57,4 +54,4 @@ Throughout this project, I researched different components, compared specificati
 ### Honorable Mention: Klevv
 Before this project, I had never heard of Klevv. I did ask an employee at the Micro Center in the "Build Your Own" section of the store about the brand, but he did not have any experience with it either.
 
-However, due to the price of RAM at the time, I decided to consider the brand based on the specifications and the price. The memory kit met the requirements for the build at a price that fit the budget. Thank you, Essencore, you have a new fan! :tada:
+However, due to the price of RAM at the time, I decided to consider the brand based on the specifications and the price. The memory kit met the requirements for the build at a price that fit the budget.
