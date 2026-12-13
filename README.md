@@ -20,8 +20,6 @@ I was asked to build a desktop computer for an individual who wanted to separate
 | Additional Fan | NZXT F420 RGB Core Single-Frame Fan (Black) |
 | Case | NZXT H9 Flow RGB Tower (Black) |
 
-> [!TIP]
-> Utilize sales at the Microcenter, your local computer store, or online to save money.
 
 ## Hardware Assembly
 - Images documenting portions of the assembly process can be found within the [Images](./Documentation/Images) directory.
@@ -29,12 +27,13 @@ I was asked to build a desktop computer for an individual who wanted to separate
  
 ## Troubleshooting
 - During initial system setup, I encountered issues involving hardware drivers.
-- The following documents outline the symptoms, investigation, and resolutions.
+- The following documents outline the issues, investigations, and resolutions.
    - [Wi-Fi Driver](./Documentation/Troubleshooting/Issue-1.md)
    - [Dedicated GPU Driver](./Documentation/Troubleshooting/Issue-2.md)
 
 ## Software Setup
-- [BIOS Configuration](./Documentation/Software-Setup/BIOS-Configuration.md)
+- During software setup, I configured a few BIOS settings related to memory performance and hardware monitoring.
+   - [BIOS Configuration](./Documentation/Software-Setup/BIOS-Configuration.md)
   
 ## Skills Exercised
 This project gave me practical experience with:
