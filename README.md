@@ -19,18 +19,18 @@ I was asked to build a desktop computer for an individual who wanted to separate
 
 
 ## Hardware Assembly
-- Images documenting portions of the assembly process can be found within the [Images](./documentation/images) directory.
+- Images documenting portions of the assembly process can be found within the [Images](./docs/images) directory.
    - Images include motherboard assembly and photographs of the completed system.
  
 ## Troubleshooting
 - During initial system setup, I encountered issues involving hardware drivers.
 - The following documents outline the issues, investigations, and resolutions.
-   - [Wi-Fi Driver](./documentation/troubleshooting/issue-1.md)
-   - [Dedicated GPU Driver](./documentation/troubleshooting/issue-2.md)
+   - [Wi-Fi Driver](./docs/troubleshooting/issue-1.md)
+   - [Dedicated GPU Driver](./docs/troubleshooting/issue-2.md)
 
 ## Software Setup
 - During software setup, I configured a few BIOS settings related to memory performance and hardware monitoring.
-   - [BIOS Configuration](./documentation/software-setup/bios-configuration.md)
+   - [BIOS Configuration](./docs/software-setup/bios-configuration.md)
   
 ## Skills Exercised
 This project gave me practical experience with:
